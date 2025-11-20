@@ -1,0 +1,44 @@
+{
+  "development": {
+    "web_url": "https://dev.example.com",
+    "api_url": "https://dev-api.example.com",
+    "database": {
+      "host": "dev-db.example.com",
+      "port": 5432,
+      "name": "dev_database"
+    },
+    "sap": {
+      "server": "dev-sap.example.com",
+      "client": "100",
+      "system_number": "00"
+    }
+  },
+  "staging": {
+    "web_url": "https://staging.example.com",
+    "api_url": "https://staging-api.example.com",
+    "database": {
+      "host": "staging-db.example.com",
+      "port": 5432,
+      "name": "staging_database"
+    },
+    "sap": {
+      "server": "staging-sap.example.com",
+      "client": "200",
+      "system_number": "00"
+    }
+  },
+  "production": {
+    "web_url": "https://example.com",
+    "api_url": "https://api.example.com",
+    "database": {
+      "host": "prod-db.example.com",
+      "port": 5432,
+      "name": "prod_database"
+    },
+    "sap": {
+      "server": "prod-sap.example.com",
+      "client": "300",
+      "system_number": "00"
+    }
+  }
+}

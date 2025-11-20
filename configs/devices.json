@@ -1,0 +1,56 @@
+{
+  "android": {
+    "platformName": "Android",
+    "platformVersion": "12.0",
+    "deviceName": "Samsung Galaxy S21",
+    "automationName": "UiAutomator2",
+    "appPackage": "com.example.app",
+    "appActivity": ".MainActivity",
+    "noReset": false,
+    "fullReset": false,
+    "newCommandTimeout": 300,
+    "waitForQuiescence": false,
+    "capabilities": {
+      "autoGrantPermissions": true,
+      "autoAcceptAlerts": true,
+      "unicodeKeyboard": true,
+      "resetKeyboard": true
+    }
+  },
+  "ios": {
+    "platformName": "iOS",
+    "platformVersion": "16.0",
+    "deviceName": "iPhone 14",
+    "automationName": "XCUITest",
+    "bundleId": "com.example.app",
+    "noReset": false,
+    "fullReset": false,
+    "newCommandTimeout": 300,
+    "capabilities": {
+      "autoAcceptAlerts": true,
+      "waitForQuiescence": false,
+      "shouldUseSingletonTestManager": false
+    }
+  },
+  "android_emulator": {
+    "platformName": "Android",
+    "platformVersion": "11.0",
+    "deviceName": "Android Emulator",
+    "automationName": "UiAutomator2",
+    "avd": "Pixel_4_API_30",
+    "appPackage": "com.example.app",
+    "appActivity": ".MainActivity",
+    "noReset": false,
+    "fullReset": false
+  },
+  "ios_simulator": {
+    "platformName": "iOS",
+    "platformVersion": "15.5",
+    "deviceName": "iPhone 13",
+    "automationName": "XCUITest",
+    "bundleId": "com.example.app",
+    "udid": "auto",
+    "noReset": false,
+    "fullReset": false
+  }
+}

@@ -1,0 +1,6 @@
+username,password,role,expected_result,environment
+admin,admin123,administrator,success,development
+user1,password123,user,success,development
+testuser,testpass,user,success,staging
+invaliduser,wrongpass,user,failure,development
+manager,manager123,manager,success,production

@@ -1,0 +1,53 @@
+{
+  "username": "your_browserstack_username",
+  "access_key": "your_browserstack_access_key",
+  "build": "Automation Test Build",
+  "project": "Test Automation Framework",
+  "debug": true,
+  "networkLogs": true,
+  "consoleLogs": "info",
+  "local": false,
+  "localIdentifier": null,
+  "browsers": {
+    "chrome_windows": {
+      "browser": "Chrome",
+      "browser_version": "latest",
+      "os": "Windows",
+      "os_version": "11",
+      "resolution": "1920x1080"
+    },
+    "firefox_windows": {
+      "browser": "Firefox",
+      "browser_version": "latest",
+      "os": "Windows",
+      "os_version": "11",
+      "resolution": "1920x1080"
+    },
+    "edge_windows": {
+      "browser": "Edge",
+      "browser_version": "latest",
+      "os": "Windows",
+      "os_version": "11",
+      "resolution": "1920x1080"
+    },
+    "safari_macos": {
+      "browser": "Safari",
+      "browser_version": "latest",
+      "os": "OS X",
+      "os_version": "Monterey",
+      "resolution": "1920x1080"
+    }
+  },
+  "mobile_devices": {
+    "android_samsung": {
+      "device": "Samsung Galaxy S22",
+      "os_version": "12.0",
+      "real_mobile": true
+    },
+    "iphone_13": {
+      "device": "iPhone 13",
+      "os_version": "15",
+      "real_mobile": true
+    }
+  }
+}

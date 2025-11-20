@@ -1,0 +1,50 @@
+{
+  "chrome": {
+    "headless": false,
+    "window_size": "1920,1080",
+    "download_path": "./downloads",
+    "options": [
+      "--start-maximized",
+      "--disable-extensions",
+      "--no-sandbox",
+      "--disable-dev-shm-usage"
+    ],
+    "prefs": {
+      "download.default_directory": "./downloads",
+      "download.prompt_for_download": false,
+      "download.directory_upgrade": true,
+      "safebrowsing.enabled": true
+    }
+  },
+  "firefox": {
+    "headless": false,
+    "window_size": "1920,1080",
+    "download_path": "./downloads",
+    "options": [
+      "--width=1920",
+      "--height=1080"
+    ],
+    "prefs": {
+      "browser.download.folderList": 2,
+      "browser.download.manager.showWhenStarting": false,
+      "browser.download.dir": "./downloads",
+      "browser.helperApps.neverAsk.saveToDisk": "application/pdf,text/csv,application/vnd.ms-excel"
+    }
+  },
+  "edge": {
+    "headless": false,
+    "window_size": "1920,1080",
+    "download_path": "./downloads",
+    "options": [
+      "--start-maximized",
+      "--disable-extensions"
+    ],
+    "prefs": {
+      "download.default_directory": "./downloads"
+    }
+  },
+  "safari": {
+    "window_size": "1920,1080",
+    "enable_automatic_inspection": false
+  }
+}
